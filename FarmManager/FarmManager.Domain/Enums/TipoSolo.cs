@@ -4,7 +4,10 @@ using System.Text;
 
 namespace FarmManager.Domain.Enums
 {
-    internal class TipoSolo
+    public enum TipoSolo
     {
+        Argiloso = 1,
+        Arenoso = 2,
+        Humoso = 3
     }
 }
